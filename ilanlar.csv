@@ -1,0 +1,20 @@
+"id","isveren_id","baslik","sirket_adi","sehir","calisma_sekli","aciklama","durum","olusturma_tarihi"
+"101","102","Senior Backend Developer (PHP / Go)","Trendyol Tech","İstanbul","Uzaktan (Remote)","Yüksek trafikli e-ticaret altyapımızda mikroservis mimarileri geliştirecek, veritabanı optimizasyonu ve ölçeklenebilir sistemler konusunda deneyimli takım arkadaşları arıyoruz.
+
+Aranan Nitelikler:
+- PHP 8+ veya Go dillerinde en az 3 yıl deneyim
+- MySQL ve Redis performansı konusunda bilgi sahibi
+- Git ve CI/CD süreçlerine hakim","Aktif","2026-12-03 18:01:01"
+"102","101","Gömülü Yazılım Geliştirme Mühendisi","ASELSAN","Ankara","Tam Zamanlı","Haberleşme ve Bilgi Teknolojileri sektör başkanlığımız bünyesinde geliştirilen yeni nesil savunma sistemlerinin gerçek zamanlı gömülü yazılımlarını tasarlayacak mühendisler aramaktayız.
+
+Sunulan İmkanlar:
+- Tamamlayıcı sağlık sigortası ve yemek kartı
+- Yüksek lisans/doktora teşvikleri","Aktif","2026-12-03 15:01:01"
+"103","104","Junior Web Geliştirici (PHP & MySQL)","Dicle Teknokent Yazılım A.Ş.","Diyarbakır","Tam Zamanlı","Kurumsal müşterilerimiz için geliştirdiğimiz web portalı ve CRM projelerinde görev alacak, öğrenmeye açık ve takım çalışmasına yatkın Junior Web Geliştirici arıyoruz.
+
+Beklentilerimiz:
+- PHP PDO ve ilişkisel veritabanı mantığına hakim
+- HTML, CSS, Bootstrap ile arayüz giydirebilen","Aktif","2026-12-02 20:01:01"
+"104","103","Otonom Sistemler Yazılım Uzmanı","Baykar Teknoloji","İstanbul","Tam Zamanlı","İnsansız hava araçları uçuş kontrol ve otonom görev yazılımlarının geliştirilmesi, simülasyon testlerinin yürütülmesi süreçlerinde yer alacak ekip arkadaşları arıyoruz.","Aktif","2026-12-02 20:01:01"
+"105","102","Ürün Tasarımcısı (UI/UX Designer)","Trendyol Tech","İzmir","Uzaktan (Remote)","Milyonlarca kullanıcının her gün etkileşime girdiği mobil ve web arayüzlerimizin kullanıcı deneyimini iyileştirecek yaratıcı tasarımcılar arıyoruz.","Aktif","2026-12-01 20:01:01"
+"106","104","Bilgi İşlem ve Sistem Destek Uzmanı","Dicle Teknokent Yazılım A.Ş.","Diyarbakır","Tam Zamanlı","Şirket içi ağ altyapısı, sunucu yönetimi, teknik destek ve donanım bakım süreçlerini yürütecek sistem destek uzmanı aranmaktadır.","Aktif","2026-11-30 20:01:01"
